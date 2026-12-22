@@ -1,0 +1,93 @@
+{
+  "format": 1,
+  "ver": "2026-12-22",
+  "title": "정적 둘레길 · 트랙 자료 목록 (trail)",
+  "about": "앱은 원본(공공데이터포털 · 산림청 · 지자체)이 아니라 이 목록과 여기 적힌 파일만 받는다. 경로는 이 파일의 주소를 기준으로 하고, 파일을 받을 때 ?v=<hash>를 붙인다.",
+  "statusLabels": {
+    "ready": "받을 수 있음",
+    "none": "준비 안 됨"
+  },
+  "sources": {
+    "durunubi": {
+      "name": "한국관광공사 두루누비 정보 서비스",
+      "kind": "trails",
+      "status": "active",
+      "phase": 1,
+      "version": "TourAPI v4.1 (2026-12 스냅샷)",
+      "license": "공공누리 제1유형 (KOGL Type 1) / CC0",
+      "attribution": "한국관광공사 두루누비 정보 서비스 (공공데이터포털)",
+      "home": "https://www.data.go.kr/data/15101974/openapi.do"
+    },
+    "forest-dullegil": {
+      "name": "산림청 숲서비스 및 둘레길 정보",
+      "kind": "trails",
+      "status": "planned",
+      "phase": 2,
+      "version": "API",
+      "license": "공공누리 제1유형 (KOGL Type 1)",
+      "attribution": "산림청 숲서비스 및 둘레길 정보(공공누리 제1유형)",
+      "home": "https://www.data.go.kr/data/15158968/openapi.do"
+    },
+    "forest-national": {
+      "name": "산림청 · 한국등산트레킹지원센터 국가숲길",
+      "kind": "trails",
+      "status": "planned",
+      "phase": 2,
+      "version": "GPX/SHP",
+      "license": "공공누리 제1유형 (KOGL Type 1)",
+      "attribution": "산림청 · 한국등산트레킹지원센터 국가숲길(공공누리 제1유형)",
+      "home": "https://www.data.go.kr/"
+    },
+    "local-dullegil": {
+      "name": "지자체 둘레길 공공데이터 (서울둘레길 · 제주올레길 · 경기둘레길 · 부산갈맷길 등)",
+      "kind": "trails",
+      "status": "planned",
+      "phase": 3,
+      "version": "CSV/GeoJSON/API",
+      "license": "공공누리 제1유형 (KOGL Type 1)",
+      "attribution": "각 지방자치단체 공공데이터포털",
+      "home": "https://data.seoul.go.kr/"
+    },
+    "osm-hiking": {
+      "name": "Geofabrik OpenStreetMap 하이킹 · 걷기 루트",
+      "kind": "trails",
+      "status": "planned",
+      "phase": 3,
+      "version": "매일 갱신",
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "home": "https://download.geofabrik.de/"
+    }
+  },
+  "countries": {
+    "kr": {
+      "name": "대한민국",
+      "nameEn": "South Korea",
+      "status": "ready",
+      "manifest": "countries/kr/manifest.json",
+      "ver": "2026-12-22",
+      "hash": "42a918289a96b546",
+      "files": 14,
+      "bytes": 919496,
+      "gz": 257165,
+      "core": {
+        "files": 3,
+        "bytes": 340402,
+        "gz": 89096
+      },
+      "lazy": {
+        "files": 11,
+        "bytes": 579094,
+        "gz": 168069
+      },
+      "categories": [
+        "routes",
+        "courses",
+        "tracks"
+      ],
+      "sources": [
+        "durunubi"
+      ]
+    }
+  }
+}

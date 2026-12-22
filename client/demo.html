@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>trail-store 확인 화면</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 24px auto; padding: 0 16px; line-height: 1.5; }
+    button { padding: 6px 12px; margin-right: 6px; cursor: pointer; }
+    pre { background: #f4f5f6; padding: 12px; border-radius: 8px; overflow: auto; max-height: 360px; }
+    .row { margin: 12px 0; }
+  </style>
+</head>
+<body>
+  <h1>정적 둘레길 · 트랙 저장소 (<code>trail</code>) 확인</h1>
+  <div class="row">
+    <button id="btnCatalog">catalog.json</button>
+    <button id="btnRoutes">routes.json</button>
+    <button id="btnCourses">courses.json</button>
+    <button id="btnPrefetch">전국 트랙 오프라인 미리 받기</button>
+    <button id="btnUsage">저장 용량</button>
+    <button id="btnClear">캐시 지우기</button>
+  </div>
+  <pre id="out">버튼을 눌러 확인하세요.</pre>
+  <script type="module">
+    import { createTrailStore } from './trail-store.js';
+    const out = document.getElementById('out');
+    const store = createTrailStore({
+      base: new URL('../', import.meta.url).href,
+      getMode: () => 'wifi',
+      onChange: (ev) => { if (ev.type === 'progress') out.textContent = `내려받는 중: ${ev.done}/${ev.total} (${(ev.bytes / 1024).toFixed(1)}KB)`; },
+    });
+    const show = (v) => { out.textContent = typeof v === 'string' ? v : JSON.stringify(v, null, 2); };
+    const run = (fn) => async () => { try { show(await fn()); } catch (e) { show(`오류: ${e.message}`); } };
+    document.getElementById('btnCatalog').onclick = run(() => store.catalog({ force: true }));
+    document.getElementById('btnRoutes').onclick = run(async () => { const d = await store.routes('kr'); return { count: d.count, walk: d.walkCount, bike: d.bikeCount, sample: d.routes.slice(0, 5) }; });
+    document.getElementById('btnCourses').onclick = run(async () => { const d = await store.courses('kr'); return { count: d.count, walk: d.walkCount, bike: d.bikeCount, tracks: d.trackCount, sample: d.courses.slice(0, 5) }; });
+    document.getElementById('btnPrefetch').onclick = run(async () => { store.want([{ country: 'kr', allTracks: true }]); return store.downloadNow(); });
+    document.getElementById('btnUsage').onclick = run(() => store.usage());
+    document.getElementById('btnClear').onclick = run(() => store.clear());
+  </script>
+</body>
+</html>

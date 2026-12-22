@@ -1,0 +1,74 @@
+{
+  "about": "정적 둘레길 · 트랙 자료 저장소(trail)의 원본 목록. 어느 원본을 어디서, 어떤 조건으로 받는지 적는다. 사람이 고치는 파일이고, tools/의 받기(fetch-*) · 가공(build-*) · 목록(catalog) 도구가 읽는다. 앱은 이 파일이 아니라 catalog.json을 읽는다.",
+  "format": 1,
+  "sources": {
+    "durunubi": {
+      "name": "한국관광공사 두루누비 정보 서비스",
+      "kind": "trails",
+      "status": "active",
+      "phase": 1,
+      "content": "코리아둘레길(해파랑길 · 남파랑길 · 서해랑길 · DMZ 평화의 길)을 포함한 전국 걷기길(DNWW) · 자전거길(DNBW) 길 목록, 코스 메타데이터, GPX 경로",
+      "home": "https://www.data.go.kr/data/15101974/openapi.do",
+      "endpoint": "https://apis.data.go.kr/B551011/Durunubi",
+      "version": "TourAPI v4.1 (2026-12 스냅샷)",
+      "license": "공공누리 제1유형 (KOGL Type 1) / CC0",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "attribution": "한국관광공사 두루누비 정보 서비스 (공공데이터포털)"
+    },
+    "forest-dullegil": {
+      "name": "산림청 숲서비스 및 둘레길 정보",
+      "kind": "trails",
+      "status": "planned",
+      "phase": 2,
+      "content": "산림청 관할 전국 둘레길 경유지, 소개, 거리, 소요시간, GPX/SHP 노선 정보",
+      "home": "https://www.data.go.kr/data/15158968/openapi.do",
+      "version": "API",
+      "license": "공공누리 제1유형 (KOGL Type 1)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "attribution": "산림청 숲서비스 및 둘레길 정보(공공누리 제1유형)"
+    },
+    "forest-national": {
+      "name": "산림청 · 한국등산트레킹지원센터 국가숲길",
+      "kind": "trails",
+      "status": "planned",
+      "phase": 2,
+      "content": "지리산둘레길 · 백두대간트레일 · DMZ펀치볼둘레길 · 대관령숲길 · 내포문화숲길 · 울진금강소나무숲길 · 한라산둘레길 · 대전둘레산길 · 속리산둘레길 GPX/SHP",
+      "home": "https://www.data.go.kr/",
+      "version": "GPX/SHP",
+      "license": "공공누리 제1유형 (KOGL Type 1)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "attribution": "산림청 · 한국등산트레킹지원센터 국가숲길(공공누리 제1유형)"
+    },
+    "local-dullegil": {
+      "name": "지자체 둘레길 공공데이터 (서울둘레길 · 제주올레길 · 경기둘레길 · 부산갈맷길 등)",
+      "kind": "trails",
+      "status": "planned",
+      "phase": 3,
+      "content": "서울 열린데이터광장 등 광역 · 기초 지자체 개방 둘레길 선형 · 점형 좌표 및 스탬프함 정보",
+      "home": "https://data.seoul.go.kr/",
+      "version": "CSV/GeoJSON/API",
+      "license": "공공누리 제1유형 (KOGL Type 1)",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "attribution": "각 지방자치단체 공공데이터포털"
+    },
+    "osm-hiking": {
+      "name": "Geofabrik OpenStreetMap 하이킹 · 걷기 루트",
+      "kind": "trails",
+      "status": "planned",
+      "phase": 3,
+      "content": "OpenStreetMap route=hiking · foot · bicycle 관계 보완 자료",
+      "home": "https://download.geofabrik.de/",
+      "version": "매일 갱신",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "attribution": "© OpenStreetMap contributors"
+    }
+  },
+  "countries": {
+    "kr": {
+      "name": "대한민국",
+      "nameEn": "South Korea",
+      "categories": ["routes", "courses", "tracks"]
+    }
+  }
+}

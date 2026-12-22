@@ -1,0 +1,200 @@
+{
+  "format": 1,
+  "country": "kr",
+  "name": "대한민국",
+  "nameEn": "South Korea",
+  "builtAt": "2026-12-22",
+  "sources": [
+    {
+      "id": "durunubi",
+      "name": "한국관광공사 두루누비 정보 서비스",
+      "categories": [
+        "routes",
+        "courses",
+        "tracks"
+      ],
+      "version": "TourAPI v4.1 (2026-12 스냅샷)",
+      "license": "공공누리 제1유형 (KOGL Type 1) / CC0",
+      "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
+      "attribution": "한국관광공사 두루누비 정보 서비스 (공공데이터포털)"
+    }
+  ],
+  "files": [
+    {
+      "file": "routes.json",
+      "category": "routes",
+      "count": 4,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 3579,
+      "gz": 1729,
+      "hash": "a47677e1f5251d11"
+    },
+    {
+      "file": "courses.json",
+      "category": "courses",
+      "count": 177,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 335521,
+      "gz": 86850,
+      "hash": "4fb5ef1a11d5b84e"
+    },
+    {
+      "file": "tracks/11.json",
+      "category": "tracks",
+      "regionCode": "11",
+      "count": 2,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 7020,
+      "gz": 2390,
+      "hash": "ee24b58bf645551c"
+    },
+    {
+      "file": "tracks/21.json",
+      "category": "tracks",
+      "regionCode": "21",
+      "count": 7,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 25618,
+      "gz": 8135,
+      "hash": "6c22886677d44b54"
+    },
+    {
+      "file": "tracks/23.json",
+      "category": "tracks",
+      "regionCode": "23",
+      "count": 5,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 13567,
+      "gz": 4386,
+      "hash": "778989956e8d6850"
+    },
+    {
+      "file": "tracks/26.json",
+      "category": "tracks",
+      "regionCode": "26",
+      "count": 6,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 19045,
+      "gz": 6048,
+      "hash": "f4f5be7fd01b7df1"
+    },
+    {
+      "file": "tracks/31.json",
+      "category": "tracks",
+      "regionCode": "31",
+      "count": 19,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 50416,
+      "gz": 14789,
+      "hash": "ae3a5d5031b65724"
+    },
+    {
+      "file": "tracks/32.json",
+      "category": "tracks",
+      "regionCode": "32",
+      "count": 37,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 103587,
+      "gz": 31726,
+      "hash": "e8b725f1f247d174"
+    },
+    {
+      "file": "tracks/34.json",
+      "category": "tracks",
+      "regionCode": "34",
+      "count": 19,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 90955,
+      "gz": 20910,
+      "hash": "7f16aab69c5bbdb1"
+    },
+    {
+      "file": "tracks/35.json",
+      "category": "tracks",
+      "regionCode": "35",
+      "count": 6,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 21701,
+      "gz": 6366,
+      "hash": "7168794fb470fbcb"
+    },
+    {
+      "file": "tracks/36.json",
+      "category": "tracks",
+      "regionCode": "36",
+      "count": 34,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 106555,
+      "gz": 30933,
+      "hash": "695bbf3ecd12e271"
+    },
+    {
+      "file": "tracks/37.json",
+      "category": "tracks",
+      "regionCode": "37",
+      "count": 16,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 53218,
+      "gz": 14901,
+      "hash": "d78d139ec7eb4eec"
+    },
+    {
+      "file": "tracks/38.json",
+      "category": "tracks",
+      "regionCode": "38",
+      "count": 26,
+      "lazy": true,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 87412,
+      "gz": 27485,
+      "hash": "01543ddaf19c8fee"
+    },
+    {
+      "file": "tracks/index.json",
+      "category": "tracks",
+      "count": 177,
+      "sources": [
+        "durunubi"
+      ],
+      "bytes": 1302,
+      "gz": 517,
+      "hash": "29471e11234bf2c9"
+    }
+  ]
+}
