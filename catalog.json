@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "ver": "2026-12-22",
+  "ver": "2026-12-31",
   "title": "정적 둘레길 · 트랙 자료 목록 (trail)",
   "about": "앱은 원본(공공데이터포털 · 산림청 · 지자체)이 아니라 이 목록과 여기 적힌 파일만 받는다. 경로는 이 파일의 주소를 기준으로 하고, 파일을 받을 때 ?v=<hash>를 붙인다.",
   "statusLabels": {
@@ -17,6 +17,16 @@
       "license": "공공누리 제1유형 (KOGL Type 1) / CC0",
       "attribution": "한국관광공사 두루누비 정보 서비스 (공공데이터포털)",
       "home": "https://www.data.go.kr/data/15101974/openapi.do"
+    },
+    "stories": {
+      "name": "둘레길 코스 사연",
+      "kind": "stories",
+      "status": "active",
+      "phase": 1,
+      "version": "2026-12",
+      "license": "MIT",
+      "attribution": "둘레길 코스 사연(사연마다 적힌 출처 참고)",
+      "home": "https://github.com/iseohyun/trail/tree/main/stories/kr"
     },
     "forest-dullegil": {
       "name": "산림청 숲서비스 및 둘레길 정보",
@@ -65,15 +75,15 @@
       "nameEn": "South Korea",
       "status": "ready",
       "manifest": "countries/kr/manifest.json",
-      "ver": "2026-12-22",
-      "hash": "42a918289a96b546",
-      "files": 14,
-      "bytes": 919496,
-      "gz": 257165,
+      "ver": "2026-12-31",
+      "hash": "c152ee64055f7093",
+      "files": 15,
+      "bytes": 1097985,
+      "gz": 311147,
       "core": {
-        "files": 3,
-        "bytes": 340402,
-        "gz": 89096
+        "files": 4,
+        "bytes": 518891,
+        "gz": 143078
       },
       "lazy": {
         "files": 11,
@@ -83,10 +93,12 @@
       "categories": [
         "routes",
         "courses",
+        "stories",
         "tracks"
       ],
       "sources": [
-        "durunubi"
+        "durunubi",
+        "stories"
       ]
     }
   }

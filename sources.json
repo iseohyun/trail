@@ -15,6 +15,18 @@
       "licenseUrl": "https://www.kogl.or.kr/info/licenseType1.do",
       "attribution": "한국관광공사 두루누비 정보 서비스 (공공데이터포털)"
     },
+    "stories": {
+      "name": "둘레길 코스 사연",
+      "kind": "stories",
+      "status": "active",
+      "phase": 1,
+      "content": "코스가 지나는 곳의 지명 유래 · 전설 · 역사 · 인물 이야기. 공개 문서를 읽고 새로 쓴 글이며, 사연마다 읽은 문서의 주소를 적는다",
+      "home": "https://github.com/iseohyun/trail/tree/main/stories/kr",
+      "version": "2026-12",
+      "license": "MIT",
+      "licenseUrl": "https://github.com/iseohyun/trail/blob/main/LICENSE",
+      "attribution": "둘레길 코스 사연(사연마다 적힌 출처 참고)"
+    },
     "forest-dullegil": {
       "name": "산림청 숲서비스 및 둘레길 정보",
       "kind": "trails",

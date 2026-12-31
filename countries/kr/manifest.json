@@ -43,6 +43,17 @@
       "hash": "4fb5ef1a11d5b84e"
     },
     {
+      "file": "stories.json",
+      "category": "stories",
+      "count": 221,
+      "sources": [
+        "stories"
+      ],
+      "bytes": 178489,
+      "gz": 53982,
+      "hash": "fb02799bbccd6906"
+    },
+    {
       "file": "tracks/11.json",
       "category": "tracks",
       "regionCode": "11",

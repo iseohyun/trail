@@ -18,7 +18,10 @@ node tools/fetch-kr-durunubi.mjs
 # 2단계: 수집된 원천 데이터 → countries/kr/{routes,courses}.json + tracks/<시도코드>.json 빌드
 node tools/build-kr-durunubi.mjs
 
-# 3단계: catalog.json 생성 및 무결성 검증
+# 3단계: stories/kr/*.json → countries/kr/stories.json (2단계 뒤에는 반드시 다시)
+node tools/build-kr-stories.mjs
+
+# 4단계: catalog.json 생성 및 무결성 검증
 node tools/catalog.mjs
 node tools/catalog.mjs --check
 node client/trail-store.test.mjs

@@ -16,9 +16,11 @@
 | `sources.json` | 원본 목록 | 원본 API/파일 주소 · 판 · 라이선스 · 화면 출처 표기 |
 | `countries/kr/routes.json` | `core` | 전국 길(테마) 마스터 목록 (걷기길 `walk` · 자전거길 `bike`, 출처 태그 포함) |
 | `countries/kr/courses.json` | `core` | 전국 코스 메타데이터 (거리 · 소요시간 · 난이도 · 순환형태 · 시도코드 · 시작/끝 좌표 · `bbox` · 상승고도 · 요약/관광/여행자정보) |
+| `countries/kr/stories.json` | `core` | 코스 사연(지명 유래 · 전설 · 역사 · 인물). 출처를 읽고 새로 쓴 글이며 사연마다 출처 주소가 있음 |
 | `countries/kr/tracks/index.json` | `core` | 시도별 트랙 팩 색인 (코스 수 · 포인트 수 · 용량) |
 | `countries/kr/tracks/<시도코드>.json` | `lazy` | 시도별 트랙 좌표 `[[lng, lat, ele?], ...]` 및 고도 프로필 (Douglas-Peucker 단순화, 1e-5° 정밀도) |
 | `client/trail-store.js` | 브라우저 모듈 | 의존성 0 ES 모듈 (Cache Storage `trail-v1`, SHA-16 검증, Wi-Fi 미리 받기, 오프라인 폴백) |
+| `stories/kr/` | 사연 원본 | 사람이 고치는 길별 사연 파일. `tools/build-kr-stories.mjs`가 `countries/kr/stories.json`으로 묶음 |
 | `tools/` | 수집 · 가공 | 외부 npm 의존성 없는 순수 Node.js 도구 (`tools/README.md`) |
 
 ## 앱에서 받기
@@ -48,7 +50,9 @@ trail.want([{ country: 'kr', allTracks: true }]);
 node tools/fetch-kr-durunubi.mjs
 # 3. 정적 JSON + 시도별 트랙 팩 빌드
 node tools/build-kr-durunubi.mjs
-# 4. catalog.json 생성 및 검증
+# 4. 코스 사연 묶기 (3번을 돌리면 목록이 새로 써지므로 그 뒤에 다시)
+node tools/build-kr-stories.mjs
+# 5. catalog.json 생성 및 검증
 node tools/catalog.mjs
 node tools/catalog.mjs --check
 node client/trail-store.test.mjs
