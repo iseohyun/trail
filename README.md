@@ -35,11 +35,11 @@ const trail = createTrailStore({
 
 const routes = await trail.routes('kr');
 const courses = await trail.courses('kr');
-const seoulTracks = await trail.tracks('kr', '11');
+const gangwonTracks = await trail.tracks('kr', '32');
 
 // Wi-Fi에서 전국(또는 관심 시도) 트랙을 미리 내려받아 오프라인 현장 이용
 trail.want([{ country: 'kr', allTracks: true }]);
-// 또는 특정 시도만: trail.want([{ country: 'kr', tracks: ['11', '32', '39'] }]);
+// 또는 특정 시도만: trail.want([{ country: 'kr', tracks: ['21', '32'] }]);
 ```
 
 ## 로컬 수집 · 빌드 · 검증

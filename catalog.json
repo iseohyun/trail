@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "ver": "2026-12-31",
+  "ver": "2027-01-01",
   "title": "정적 둘레길 · 트랙 자료 목록 (trail)",
   "about": "앱은 원본(공공데이터포털 · 산림청 · 지자체)이 아니라 이 목록과 여기 적힌 파일만 받는다. 경로는 이 파일의 주소를 기준으로 하고, 파일을 받을 때 ?v=<hash>를 붙인다.",
   "statusLabels": {
@@ -75,20 +75,20 @@
       "nameEn": "South Korea",
       "status": "ready",
       "manifest": "countries/kr/manifest.json",
-      "ver": "2026-12-31",
-      "hash": "c152ee64055f7093",
-      "files": 15,
-      "bytes": 1097985,
-      "gz": 311147,
+      "ver": "2027-01-01",
+      "hash": "dea54c9c9b682478",
+      "files": 14,
+      "bytes": 1097749,
+      "gz": 310700,
       "core": {
         "files": 4,
-        "bytes": 518891,
-        "gz": 143078
+        "bytes": 518777,
+        "gz": 142823
       },
       "lazy": {
-        "files": 11,
-        "bytes": 579094,
-        "gz": 168069
+        "files": 10,
+        "bytes": 578972,
+        "gz": 167877
       },
       "categories": [
         "routes",

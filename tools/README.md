@@ -40,3 +40,4 @@ node tools/serve.mjs
   - `--force`: 캐시를 무시하고 다시 받기
 - `build-kr-durunubi.mjs`:
   - `--simplify=12`: Douglas-Peucker 허용 오차(미터, 기본 12m)
+  - 원본의 시군이 틀린 코스는 이 파일의 `SIGUN_FIXES`에 적어 바로잡습니다(시작점 기준).

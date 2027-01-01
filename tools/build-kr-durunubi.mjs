@@ -44,6 +44,32 @@ if (!routesRaw || !coursesRaw) {
 }
 
 const gpxDir = path.join(rawDir, 'gpx');
+
+/**
+ * 원본(두루누비 API)의 시군이 틀린 코스 바로잡기. 시군은 시작점 기준이다.
+ * raw가 원본 값과 다르면(원본이 고쳐졌으면) 보정하지 않고 원본을 쓴다.
+ */
+const SIGUN_FIXES = new Map([
+  // DMZ 평화의 길 19-1코스(우회로): 철원 와수리 → 화천 명월2리
+  ['T_CRS_MNG0000005701', { raw: '서울 강동구', sigun: '강원 철원군' }],
+  // DMZ 평화의 길 31-1코스(우회로): 고성 진부령미술관 → 소똥령마을
+  ['T_CRS_MNG0000005702', { raw: '서울 강남구', sigun: '강원 고성군' }],
+  // 서해랑길 85코스: 전 구간이 평택
+  ['T_CRS_MNG0000005359', { raw: '충남 아산시', sigun: '경기 평택시' }],
+  // 서해랑길 76코스: 경로가 서산
+  ['T_CRS_MNG0000005350', { raw: '충남 태안군', sigun: '충남 서산시' }],
+  // 남파랑길 3코스: 중구에서 시작해 서구 · 사하구로
+  ['T_CRS_MNG0000005118', { raw: '부산 영도구', sigun: '부산 중구' }],
+]);
+
+function sigunOf(id, raw) {
+  const fix = SIGUN_FIXES.get(id);
+  if (!fix) return raw;
+  if (raw === fix.raw) return fix.sigun;
+  console.warn(`  시군 보정 건너뜀(${id}): 원본이 '${raw}'(으)로 바뀜 — SIGUN_FIXES에서 지워도 되는지 확인`);
+  return raw;
+}
+
 const kindOf = (brdDiv) => (String(brdDiv).toUpperCase() === 'DNBW' ? 'bike' : 'walk');
 
 const parseNum = (v) => {
@@ -93,7 +119,7 @@ for (const c of coursesRaw.items ?? []) {
 
   const routeId = String(c.routeIdx ?? '').trim();
   const kind = kindOf(c.brdDiv);
-  const sigun = stripHtml(c.sigun);
+  const sigun = sigunOf(id, stripHtml(c.sigun));
   const regionCode = regionCodeOfSigun(sigun);
 
   // GPX 파싱
